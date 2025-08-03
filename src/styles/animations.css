@@ -1,0 +1,11 @@
+.feature-card, .kpi-card, .contact-form, .navbar, .footer {
+  will-change: transform, opacity;
+  transition: box-shadow 0.25s;
+}
+.feature-card:hover {
+  box-shadow: 0 6px 24px #6119b74a;
+  transform: scale(1.06);
+}
+.kpi-card:hover {
+  transform: scale(1.03);
+}

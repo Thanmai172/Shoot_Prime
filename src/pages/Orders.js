@@ -1,0 +1,8 @@
+// Example: src/pages/Orders.js
+import React from 'react';
+
+const Orders = () => (
+  <div>Orders Page</div>
+);
+
+export default Orders;

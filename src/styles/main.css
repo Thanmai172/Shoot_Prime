@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7f8fb;
+  color: #222;
+}
+
+.navbar {
+  background: #171a2b;
+  color: #fff;
+  padding: 2rem 3rem 2rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar__logo { font-weight: bold; font-size: 1.5rem; }
+.navbar__links { display: flex; gap: 2rem; list-style: none; }
+
+.hero { background: linear-gradient(120deg, #6119b7 70%, #bb7fff 100%); color: #fff; padding: 5rem 2rem; text-align: center; }
+.hero h1 { font-size: 2.5rem; }
+.hero__content { max-width: 600px; margin: auto; }
+.cta-primary { background: #fff; color: #6119b7; border: none; padding: 1rem 2rem; border-radius: 2rem; cursor: pointer; font-weight: bold; margin-top: 1.5rem; }
+
+.features { padding: 4rem 1rem; text-align: center; }
+.features__list { margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.8rem; }
+.feature-card { background: #fff; box-shadow: 0 2px 8px #0001; padding: 1.5rem 2rem; border-radius: 1.5rem; min-width: 180px; }
+.feature-card__icon { font-size: 2.5rem; margin-bottom: 8px; display: block; }
+
+.analytics { padding: 4rem 1rem; text-align: center; }
+.analytics__chart { margin: 1.8rem auto; }
+
+.dashboard { padding: 4rem 1rem; background: #eef0fb; }
+.dashboard__kpis { display: flex; justify-content: center; gap: 2rem; margin-top: 2rem; }
+.kpi-card { background: #fff; border-radius: 1rem; padding: 1.2rem 2rem; text-align: center; box-shadow: 0 2px 7px #0001; }
+.kpi-card strong { font-size: 2rem; }
+
+.contact { padding: 4rem 1rem; text-align: center; background: #f7f7fa; }
+.contact-form { display: flex; flex-direction: column; max-width: 340px; margin: 0 auto 1.2rem auto; gap: 1rem; }
+.contact-form input, .contact-form textarea { padding: 0.7rem; border-radius: 0.6rem; border: 1px solid #bbb; }
+.contact-form button { background: #6119b7; color: #fff; border: none; border-radius: 0.8rem; padding: 0.9rem 0; font-weight: bold; cursor: pointer; margin-top: 1rem; }
+.contact__info span { display: block; margin-top: 0.4rem; color: #6119b7; }
+
+.footer { padding: 2rem 1rem; background: #171a2b; color: #fff; text-align: center; }
